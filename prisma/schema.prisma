@@ -14,6 +14,22 @@ model Student {
   enrollments Enrollment[]
   attempts    Attempt[]
 }
+
+enum Role {
+  USER
+  ADMIN
+  STUDENT
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String
+  role      Role     @default(USER)
+}
+
+
 model Attempt { 
   id        String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
   quizId    String   @db.Uuid
