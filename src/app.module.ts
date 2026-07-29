@@ -8,6 +8,7 @@ import { IngestionModule } from './modules/ingestion/ingestion.module';
 import { SearchModule } from './modules/search/dto/search.module';
 import { StudentQuizzesModule } from './modules/student-quizzes/student-quizzes.module';
 import { AdminQuizzesModule } from './modules/admin-quizzes/admin-quizzes.module';
+import { AnalyticsModule } from './analytics/analytics.module';
 
 @Module({
   imports: [
@@ -22,6 +23,7 @@ import { AdminQuizzesModule } from './modules/admin-quizzes/admin-quizzes.module
     SearchModule,
     StudentQuizzesModule,
     AdminQuizzesModule,
+    AnalyticsModule,
   ],
 })
 export class AppModule {}
